@@ -1,0 +1,10 @@
+<!-- The brand logo, on a 34 x 34 canvas -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 34 34">
+    <!-- Red square with rounded corners -->
+    <rect width="34" height="34" rx="9" fill="#ff3b3b"/>
+    <!-- The open black "C" -->
+    <path d="M21.357 11.245A8 8 0 1 0 21.357 22.755" fill="none" stroke="#000" stroke-width="3.4" stroke-linecap="round"/>
+    <!-- The black dot -->
+    <circle cx="23.6" cy="17" r="2.3" fill="#000"/>
+<!-- End of the logo -->
+</svg>
