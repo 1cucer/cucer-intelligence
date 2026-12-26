@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="screenshots/app-screens.png" alt="The app on a phone-sized screen: the opening film, Home, Services and Contact, in red on black">
+  <img src="screenshots/app-screens.png" alt="The app on a phone-sized screen: Home with a black hole made of particles, Services, the project room and Contact, in red on black">
 </p>
 
 > This is the presentation of the project. The source code is private.
@@ -23,7 +23,9 @@
 
 The same code runs as a native Android app, a native iOS app and a web app compiled to WebAssembly.
 
-- **Cinematic opening.** A 20-second film through space past Saturn. The planet, its rings and the stars are drawn in Kotlin on a Compose canvas, with no video file and no 3D engine.
+- **One living object.** The particle object of the website lives in the app too, drawn in shared Kotlin: a black hole on Home, a galaxy on Contact, a new form for every division. It follows the scroll and the finger.
+- **Cinematic opening.** The same object plays a short film on the first launch and signs the name CUCER. Later launches play the signature alone, in under two seconds. No video file and no 3D engine.
+- **A project room.** A client follows the stages, approves screens, reads messages and opens files. Today it runs on sample data.
 - **One navigation, every screen size.** A bottom bar on phones, a side rail on tablets and browsers, and working back buttons and addresses on the web.
 - **Two colors only.** Pure black and one red.
 - **Tested.** Unit tests cover the rules, and UI tests drive the real app in the iOS simulator.
