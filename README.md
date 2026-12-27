@@ -17,7 +17,7 @@
   <img src="screenshots/app-screens.png" alt="The app on a phone-sized screen: Home with a black hole made of particles, Services, the project room and Contact, in red on black">
 </p>
 
-> This is the presentation of the project. The full source code, app and website, is in [cucer-intelligence-app](https://github.com/1cucer/cucer-intelligence-app).
+> Source code is private. Demo on request.
 
 ## The app
 
