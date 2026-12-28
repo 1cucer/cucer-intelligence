@@ -28,7 +28,8 @@ The same code runs as a native Android app, a native iOS app and a web app compi
 - **A project room.** A client follows the stages, approves screens, reads messages and opens files. Today it runs on sample data.
 - **One navigation, every screen size.** A bottom bar on phones, a side rail on tablets and browsers, and working back buttons and addresses on the web.
 - **Two colors only.** Pure black and one red.
-- **Tested.** Unit tests cover the rules, and UI tests drive the real app in the iOS simulator.
+- **Tested.** Unit tests cover the rules, and UI tests drive the real app in the iOS simulator. The particle engine is compared, frame by frame, with a slow and plain version of the same physics.
+- **Fast.** Moving 30,000 particles under a finger takes about a quarter of a millisecond, measured on an Apple M5 Pro. A screen at 120 Hz leaves eight.
 
 <p align="center">
   <img src="screenshots/app-desktop.png" alt="The same app in a desktop browser, with a side rail for navigation">
@@ -49,6 +50,13 @@ Plain HTML, CSS and JavaScript, with no framework.
 <p align="center">
   <img src="screenshots/site-demo.png" alt="The live demo: a task list inside a phone drawn with red particles">
 </p>
+
+## The family
+
+- [Cucer Bank](https://github.com/1cucer/cucer-bank): see what a payment does to your next five months, before you make it. A demo, not a bank.
+- [Red Blocks](https://github.com/1cucer/red-blocks): a falling blocks game in one colour.
+
+Both are open to read, and both are one Kotlin codebase for Android, iOS, desktop and web. They come from the house of [CUCER](https://github.com/1cucer).
 
 ---
 
