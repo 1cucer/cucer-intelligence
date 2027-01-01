@@ -53,10 +53,10 @@ Plain HTML, CSS and JavaScript, with no framework.
 
 ## The family
 
-- [Cucer Bank](https://github.com/1cucer/cucer-bank): see what a payment does to your next five months, before you make it. A demo, not a bank. [Download it](https://github.com/1cucer/cucer-bank/releases/latest) for Mac or Android, or as a website to run yourself.
-- [Red Blocks](https://github.com/1cucer/red-blocks): a falling blocks game in one colour.
+- [Cucer Bank](https://github.com/thecucer/cucer-bank): see what a payment does to your next five months, before you make it. A demo, not a bank. [Download it](https://github.com/thecucer/cucer-bank/releases/latest) for Mac or Android, or as a website to run yourself.
+- [Red Blocks](https://github.com/houseofcucer/red-blocks): a falling blocks game in one colour.
 
-Both are open to read, and both are one Kotlin codebase for Android, iOS, desktop and web. They come from the house of [CUCER](https://github.com/1cucer).
+Both are open to read, and both are one Kotlin codebase for Android, iOS, desktop and web. They come from the house of [CUCER](https://github.com/thecucer).
 
 ---
 
